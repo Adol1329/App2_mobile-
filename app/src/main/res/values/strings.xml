@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">Assignment App 2</string>
+    <string name="welcome">Welcome!</string>
+</resources>

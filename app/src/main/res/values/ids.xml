@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="editTextFullName" type="id" />
+    <item name="editTextSignUpEmail" type="id" />
+    <item name="editTextSignUpPassword" type="id" />
+    <item name="radioGroupGender" type="id" />
+    <item name="radioButtonMale" type="id" />
+    <item name="radioButtonFemale" type="id" />
+    <item name="checkBoxTerms" type="id" />
+    <item name="buttonSignUp" type="id" />
+    <item name="textViewBackToLogin" type="id" />
+</resources>
